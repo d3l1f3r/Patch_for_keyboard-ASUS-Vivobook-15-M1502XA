@@ -26,4 +26,4 @@ After all, reboot the system and keyboard will work.
 
 This serves as a potential fix for many modern ASUS laptops (including the Vivobook, Zenbook, TUF, and ExpertBook series) as well as certain Lenovo and HP models—specifically those equipped with AMD Ryzen processors or newer Intel chips that exhibit a similar ACPI-related bug. However, for each individual laptop, the corresponding dsdt.aml file must be extracted and compiled specifically for that device.
 
-! And Don't update the BIOS or the config become deprecated.
+! And Don't update the BIOS—the config become deprecated.
