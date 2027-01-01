@@ -15,7 +15,9 @@ Copy file to /boot:
 sudo cp acpi_override.img /boot/
 ```
 Call it in your bootloader:
+
 For system-boot: Open `/boot/loader/entries/arch.conf` and add `initrd /acpi_override.img` before general `initramfs`.
+
 For GRUB: Add the path to /etc/default/grub to variable `GRUB_EARLY_INITRD_LINUX_CUSTOM="acpi_override.img"` and execute sudo grub-mkconfig -o /boot/grub/grub.cfg
 
 After all, reboot the system and keyboard will work.
